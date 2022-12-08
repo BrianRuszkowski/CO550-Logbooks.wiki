@@ -99,7 +99,9 @@ Screenshot your code and working UI where appropriate
 
 Explain one benefit of using the Entity Framework (EF) approach instead of direct database querying?
 
-[INSERT ANSWER HERE]
+Answer:
+
+Reduces development time
 
 ## Question 6 (6 marks)
 
@@ -110,10 +112,18 @@ Research the following concepts and explain in your own words what they are and 
 
 (Reference: https://msdn.microsoft.com/en-us/library/ms178359.aspx#dbfmfcf)
 
-[INSERT ANSWER HERE]
+Answer:
+
+Database First - Database first approach is used when a database is ready, then the Entity Framework will create a data model for you which consists the properties and classes that correspond to the database objects. The EDMX file stores your information about the structure where the model codes(classes, properties, DbContext) has been created. It will then generate a database schema corresponding to the model.
+
+Model First - Model First allows you to create a new model using the entity framework if one has not yet been created. The Entity Framework designer in Visual Studio allows you to create a new model in an EDMX file(.edmx extension) and can be viewed and edited in the Entity Framework Designer. Classes that you interact with in your application are generated from the EDMX file.
+
+Code First - With the code first approach you can define your model using code such as C#. With such you can create and customise your own classes and properties which I believe that this approach is more preferred as you are not limited to what you can add to your classes and properties. With such you can also design to your own liking and after time if you want to change your code it is easier to do so.
 
 ## Question 7 (2 mark): 
 
 Which of the approaches are we using in the ASP.NET tutorials?
 
-[INSERT ANSWER HERE]
+Answer:
+
+Code First
