@@ -8,7 +8,25 @@
 5. What is a pull request
 6. What is an Issue
 
-[INSERT ANSWER HERE]
+Answer:
+
+1. Github is a software that keeps track of your work, changes of your recent and past work, keeps your code intact for future reference and allows you to store your code in a safe environment. This is a great tool for all types of programmers as this allows programmers to see what changes have been done or added to their code and it's a useful tool to have a visual idea of what else needs to be done and to keep track of progress. It is very beneficial for any team projects your teammates can see what has been added and they can spot a mistake and you can rest reassured that you have other people's opinion 
+
+2.
+
+Commit: Committing is a process which records any types of additions to the work, changes or updates made to the repository. These can be done from any machine that you are using to update or change your work
+
+Pull: Pulling is a process which you can pull any progress that is done on Github and merges it with your progress in your local repository.
+
+Push: Pushing is a process where you can save any changes that you have done to your local repository and push them to Github so that it updates your progress on that repository. After that is done you can go to Github and see any changes that you have done
+
+3. Cloning creates a local copy of the remote repository. This allows you to make all of the edits locally rather than directly to the source files of the original repo.
+
+4. Branching is when a repository is created with content on GitHub. GitHub creates the repository with a single branch. This first branch is done by default. But is visible to everyone unless made otherwise
+
+5. After initializing a pull request, you'll see a review page that shows a high-level overview of the changes between your branch and the repository's base branch
+
+6. Issues let you track your work on GitHub, where development happens. When you mention an issue in another issue or pull request
 
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
 
