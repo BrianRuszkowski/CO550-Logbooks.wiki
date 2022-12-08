@@ -57,7 +57,9 @@ Creating a brand new user sign up and login system would be very time consuming 
 }
 ```
 
-[INSERT ANSWER HERE]
+Answer:
+
+The question mark is another way of an if else statement but this method is making the code more compact.
 
 ## Question 6 (8 marks) – demonstrate your understanding of the following concepts
 
