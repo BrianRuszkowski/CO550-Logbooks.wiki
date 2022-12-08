@@ -42,7 +42,10 @@ Answer: Bootstrap is a collection of codes that are useful for writing in HTML, 
 ## Question 4 (2 mark) – User Registration and Login
 Explain why it would not be advantageous to build your own user registration and login system from scratch within ASP.net. What system already exists for this type of functionality?
 
-[INSERT ANSWER HERE]
+Answer:
+
+Creating a brand new user sign up and login system would be very time consuming and pointless as there are tones of the same ones on the web and can be downloaded. This would reduce time as there is no point creating it from scratch and wasting time on this whilst you could be doing something more unique.
+
 
 ## Question 5 (2 marks) – What does the question mark (?) in the following method declaration mean?
 
