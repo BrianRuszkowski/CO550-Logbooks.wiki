@@ -15,7 +15,6 @@ https://github.com/BNU-550/asp-razor-currencyconverter-BrianRuszkowski/tree/mast
 
 ![](https://github.com/BNU-550/asp-razor-currencyconverter-BrianRuszkowski/blob/master/Images/Currency%20Converter%20Registered.png) 
 
-*[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]*
 
 
 ## Task 2 (4 marks)
