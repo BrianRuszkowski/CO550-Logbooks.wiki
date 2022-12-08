@@ -37,7 +37,9 @@ Code minification is the process of removing all unnecessary characters from the
 ## Question 3 (4 marks) – Explain what Bootstrap is 
 Why it is useful for building web interface layouts. How many columns is the bootstrap grid system based on?
 
-Answer: Bootstrap is a collection of codes that are useful for writing in HTML, C# or Java. Bootstrap is a 12 columns across a page these columns that create a grid system can be used as a singular or as a grouped entity. This can be used to create a fully responsive website
+Answer: 
+
+Bootstrap is a collection of codes that are useful for writing in HTML, C# or Java. Bootstrap is a 12 columns across a page these columns that create a grid system can be used as a singular or as a grouped entity. This can be used to create a fully responsive website
 
 ## Question 4 (2 mark) – User Registration and Login
 Explain why it would not be advantageous to build your own user registration and login system from scratch within ASP.net. What system already exists for this type of functionality?
