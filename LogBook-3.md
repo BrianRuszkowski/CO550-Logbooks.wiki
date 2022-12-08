@@ -15,8 +15,17 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+https://github.com/BNU-550/asp-razor-movies-BrianRuszkowski/tree/master
+
+![](https://github.com/BNU-550/asp-razor-currencyconverter-BrianRuszkowski/blob/master/Images/Adding%20movie.jpg)
+
+![](https://github.com/BNU-550/asp-razor-currencyconverter-BrianRuszkowski/blob/master/Images/Edit%20Movie.jpg)
+
+![](https://github.com/BNU-550/asp-razor-currencyconverter-BrianRuszkowski/blob/master/Images/Movie%20Info.jpg)
+
+![](https://github.com/BNU-550/asp-razor-currencyconverter-BrianRuszkowski/blob/master/Images/Delete%20Movie.jpg)
+
+![](https://github.com/BNU-550/asp-razor-currencyconverter-BrianRuszkowski/blob/master/Images/List%20of%20Movies.jpg)
 
  
 ## Task 2 MVC Movies (8 Marks)
