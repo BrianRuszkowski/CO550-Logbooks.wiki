@@ -4,7 +4,9 @@
  
 Research and explain two advantages of using Blazor over ASP.NET MVC or Razor Pages
 
-[INSERT ANSWER HERE]
+Answer:
+
+There are 2 advantages of using blazor over ASP.NET MVC or Razor pages. One is versatility in activation and the Second advantage is extra/more functionality for the client side applications.
 
 ## Task 2 (16 marks) – Blazor Components
 
