@@ -5,7 +5,7 @@ Research and explain what ASP.NET Scaffolding is and why it is useful
 
 Answer:
 
-It saves a lot of time as it allows you to add code which interacts with the data models.
+It saves a lot of time as it allows you to add code which interacts with the data models. You add scaffolding to your project when you want to quickly add code that interacts with data models. Creating models with the elements you want to place inside of your scaffolding. Additionally then being able to place data annotations to make things required, a character limit and so on. Using scaffolding can reduce the amount of time to develop standard data operations in your project.
 
 ## Task 2 (8 marks) – Showing Related Data
 
