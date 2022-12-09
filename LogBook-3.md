@@ -56,6 +56,20 @@ https://github.com/BNU-550/asp-mvc-movies-BrianRuszkowski/tree/master
 
 ![](https://github.com/BNU-550/asp-razor-currencyconverter-BrianRuszkowski/blob/master/Images/MVC%20Movies%20List.jpg)
 
+![](https://github.com/BrianRuszkowski/CO550-Logbooks/blob/main/22274a7371c5fbae384a0d1c7723d072.png?raw=true)
+
+![]()
+
+![]()
+
+![]()
+
+![]()
+
+![]()
+
+![]()
+
 ## Task 3 Razor Pages Contoso (10 marks)
 
 Complete Step 1 of the ASP.NET Core Razor Pages tutorial here:
