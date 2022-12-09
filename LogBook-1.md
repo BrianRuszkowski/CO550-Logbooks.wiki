@@ -59,7 +59,7 @@ Creating a brand new user sign up and login system would be very time consuming 
 
 Answer:
 
-The question mark is another way of an if else statement but this method is making the code more compact.
+The question mark declaration means nullable type. This allows a data type's value to be set to a special value of null.
 
 ## Question 6 (8 marks) – demonstrate your understanding of the following concepts
 
