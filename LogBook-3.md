@@ -58,17 +58,21 @@ https://github.com/BNU-550/asp-mvc-movies-BrianRuszkowski/tree/master
 
 ![](https://github.com/BrianRuszkowski/CO550-Logbooks/blob/main/22274a7371c5fbae384a0d1c7723d072.png?raw=true)
 
-![]()
+![](https://github.com/BrianRuszkowski/CO550-Logbooks/blob/main/4cceb3728fbc7199331de206f9cdfaed.png?raw=true)
 
-![]()
+![](https://github.com/BrianRuszkowski/CO550-Logbooks/blob/main/4dc1a6c670f30d3a0c0a12f677e71313.png?raw=true)
 
-![]()
+![](https://github.com/BrianRuszkowski/CO550-Logbooks/blob/main/5a4930c786a64b13db887810e895a9cd.png?raw=true)
 
-![]()
+![](https://github.com/BrianRuszkowski/CO550-Logbooks/blob/main/60aee0bb2a23230a39a29081e66a40ae.png?raw=true)
 
-![]()
+![](https://github.com/BrianRuszkowski/CO550-Logbooks/blob/main/76679ce12f9e3d031c13a5a5c858159d.png?raw=true)
 
-![]()
+![](https://github.com/BrianRuszkowski/CO550-Logbooks/blob/main/abed72e366a10b4ee0d80e507ec78d44.png?raw=true)
+
+![](https://github.com/BrianRuszkowski/CO550-Logbooks/blob/main/c16d018d35de203e818908fe0268e480.png?raw=true)
+
+![](https://github.com/BrianRuszkowski/CO550-Logbooks/blob/main/c49054d311aca40b74c8aa11c6fc0004.png?raw=true)
 
 ## Task 3 Razor Pages Contoso (10 marks)
 
