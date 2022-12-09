@@ -144,4 +144,4 @@ Which of the approaches are we using in the ASP.NET tutorials?
 
 Answer:
 
-Code First
+We use the Model first approach as when we have a model we get an idea of the layout and the design of what needs to be done. As soon as we have our model done we then can start coding. Without the model first approach it would be difficult to understand what needs to be done but since we have a model we have a very good understanding and then we can start to code around it.
