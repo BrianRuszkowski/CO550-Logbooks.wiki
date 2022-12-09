@@ -94,6 +94,10 @@ https://github.com/BNU-550/asp-razor-contoso-BrianRuszkowski/tree/master
 
 ![](https://github.com/BNU-550/asp-razor-currencyconverter-BrianRuszkowski/blob/master/Images/ASP%20Contoso%20Uni.png)
 
+![](https://github.com/BrianRuszkowski/CO550-Logbooks/blob/main/Contoso%20uni%201.png?raw=true)
+
+![](https://github.com/BrianRuszkowski/CO550-Logbooks/blob/main/Contoso%20uni%202.png?raw=true)
+
 ## Task 4 MVC Contoso (10 marks)
 
 Complete Step 1 of the ASP.NET Core MVC Contoso tutorial here:
