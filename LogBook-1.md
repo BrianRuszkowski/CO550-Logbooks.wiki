@@ -68,4 +68,12 @@ The question mark declaration means nullable type. This allows a data type's val
 3. The MVVM design pattern used by Razor Pages
 4. Explain Dependancy Injection
 
-[INSERT ANSWERS HERE]
+Answers:
+
+1. MVC Design pattern specifies that an application consist of a data model, presentation information and control the information The pattern requires that each of these be separated into different objects. MVC is more basically a architectural pattern but not for complete applications. MVC mostly relates to the UI / interaction layer of the application. MVC has different roles of models, views and controllers. The model contains pure app data  it does not contain logic how to present data to the user. View presents the model's data to the user the view knows how to access model's data. But does not understand what this data means or what user can do with it. The controller exists between the view and model it listens to the events triggered by the view or something else and from there the Controller executes the appropriate reaction to these events.
+
+2. Razor is a markup syntax that lets you embed server based code into web pages using C#. It is not a programming language it is a server side markup language.
+
+3. Model-View ViewModel (MVVM) is a software design pattern that is structured to separate program logic and user interface controls. MVVM is also known as model-view binder
+
+4. Dependency injection is basically providing the objects that an object needs instead of having it construct them itself. It's a very useful technique for testing, since it allows dependencies to be mocked or stubbed out.
