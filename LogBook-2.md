@@ -50,3 +50,7 @@ A database is storage and display information in a web application for example R
 
 ## Question 5 (4 marks)
 Discuss the differences and similarities between ASP.NET Web Forms and ASP.NET Core Razor pages and explain why Razor Pages is more appropriate for modern web application development compared to Web Forms (Include at least 2 references and write at least 200 words)``````
+
+Answer:
+
+In summary ASP.NET Web Forms and ASP.NET Core Razor pages compatibilities, web pages is a framework for creating simple web applications. It can use either web forms or razor pages to create a website using the web forms render engine. Razor pages is mostly server side code that forms into HTML and C-Sharp. But razor itself is an engine based system and when starting a new page on razor pages you will have to use an @ symbol to work on the form. In conclusion there are some minor differences, but in most cases they are practically the same as they both are ASP.NET web forms.
